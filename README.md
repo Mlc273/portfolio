@@ -9,6 +9,13 @@ A responsive four-page portfolio built with Next.js and Tailwind CSS, published 
   and linked from the header. It's a frozen copy, so changes to `src/` don't affect it.
 - **Deploys** run automatically through `.github/workflows/deploy.yml` on every push to `main`.
 
+## GitHub Pages setup
+
+In the repository's **Settings → Pages**, enable Pages by selecting **GitHub Actions**
+as the build and deployment source. If the deploy job reports a 404 and says Pages
+must be enabled, check this setting, then run **Deploy to GitHub Pages** from the
+Actions tab on `main` or push a new commit to `main`.
+
 ## Getting Started
 
 Install dependencies and start the development server:
