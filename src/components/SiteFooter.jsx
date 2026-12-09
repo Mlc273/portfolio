@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { assignmentOneHref, navigation } from "../data/navigation.js";
 import { profile } from "../data/profile.js";
+import { icons, socialLinks } from "../data/social.jsx";
 
 export default function SiteFooter() {
   return (
@@ -16,9 +17,26 @@ export default function SiteFooter() {
             Assignment One
           </a>
         </nav>
-        <p>
-          © {new Date().getFullYear()} {profile.name}. Built with Next.js and Tailwind CSS.
-        </p>
+        <div className="flex flex-col gap-3 sm:items-end">
+          <ul aria-label="Social profiles" className="flex gap-4">
+            {socialLinks.map(({ key, label, href }) => (
+              <li key={key}>
+                <a
+                  className="inline-flex items-center gap-2 transition-colors hover:text-ink dark:hover:text-white"
+                  href={href}
+                  rel="noreferrer"
+                  target="_blank"
+                >
+                  {icons[key]}
+                  {label}
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p>
+            © {new Date().getFullYear()} {profile.name}. Built with Next.js and Tailwind CSS.
+          </p>
+        </div>
       </div>
     </footer>
   );

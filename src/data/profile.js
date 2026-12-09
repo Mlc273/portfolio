@@ -26,6 +26,10 @@ export const profile = {
   },
 };
 
+// The "What I'm doing" card on the Home page.
+export const focus =
+  "Studying computer science at Ensign College while running my nail business and managing rental properties. Right now I'm building websites with React and Next.js.";
+
 // Big numbers shown near the top of the Home page.
 export const highlights = [
   { value: "35+", label: "years managing rental properties" },
@@ -157,14 +161,24 @@ export const uses = [
     items: [
       {
         title: "Visual Studio Code",
+        icon: "/icons/vscode.svg",
         description: "My editor for every class project, with ESLint and Prettier keeping my code tidy.",
       },
       {
         title: "GitHub",
+        icon: "/icons/github.svg",
         description: "Where I keep my projects, work with my group, and publish this site with GitHub Pages.",
       },
-      { title: "Node.js & npm", description: "For running, testing, and building JavaScript projects like this one." },
-      { title: "Next.js & Tailwind CSS", description: "The framework and styling tools this portfolio is built with." },
+      {
+        title: "Node.js & npm",
+        icon: "/icons/terminal.svg",
+        description: "For running, testing, and building JavaScript projects like this one.",
+      },
+      {
+        title: "Next.js & Tailwind CSS",
+        icon: "/icons/css3.svg",
+        description: "The framework and styling tools this portfolio is built with.",
+      },
     ],
   },
   {
@@ -172,6 +186,7 @@ export const uses = [
     items: [
       {
         title: "Figma",
+        icon: "/icons/figma.svg",
         description: "Where my group's portfolio design started, and where I look when building a layout.",
       },
     ],
@@ -181,10 +196,12 @@ export const uses = [
     items: [
       {
         title: "Social media",
+        icon: "/icons/chat.svg",
         description: "How I market Christiansen Creative Creations and keep in touch with clients.",
       },
       {
         title: "Scheduling & bookkeeping",
+        icon: "/icons/calendar.svg",
         description: "Keeping appointments, supplies, and money organized for my business and rentals.",
       },
     ],
@@ -194,6 +211,7 @@ export const uses = [
     items: [
       {
         title: "Windows 11 laptop",
+        icon: "/icons/windows.svg",
         description: "My everyday computer for coursework, coding, and everything in between.",
       },
     ],

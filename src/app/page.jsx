@@ -2,7 +2,7 @@ import Link from "next/link";
 import Photo from "../components/Photo.jsx";
 import SocialLinks from "../components/SocialLinks.jsx";
 import WorkTimeline from "../components/WorkTimeline.jsx";
-import { highlights, notes, profile, skills } from "../data/profile.js";
+import { focus, highlights, notes, profile, skills } from "../data/profile.js";
 
 export const metadata = {
   title: { absolute: `${profile.name} — Portfolio` },
@@ -114,6 +114,15 @@ export default function Home() {
       <div className="container-page mt-20 grid gap-14 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] lg:gap-16">
         <Notes />
         <div className="space-y-8">
+          <section aria-labelledby="focus-heading" className="card">
+            <h2 className="text-xl font-semibold" id="focus-heading">
+              What I&apos;m doing
+            </h2>
+            <p className="mt-3 leading-relaxed text-stone-700 dark:text-stone-300">{focus}</p>
+            <Link className="btn-primary mt-5" href="/projects/">
+              See my projects <span aria-hidden="true">↗</span>
+            </Link>
+          </section>
           <section aria-labelledby="work-heading" className="card">
             <h2 className="text-xl font-semibold" id="work-heading">
               Recent work
